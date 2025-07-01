@@ -26,3 +26,8 @@ cadence_conformal
 synopsys_formality
 questa_autocheck
 reports
+
+# Linty
+.linty/work/
+.idea/
+.scannerwork/

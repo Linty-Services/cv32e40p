@@ -16,8 +16,8 @@ Review the [documentation](https://doc.linty-services.com/doc/scan.html#linter-c
 
 Add the following files to the root of your repository:
 
-* [`read.ys`](read.ys)
-* [`hierarchy.ys`](hierarchy.ys)
+* [`read.ys`](.linty/elaboration/read.ys)
+* [`hierarchy.ys`](.linty/elaboration/hierarchy.ys)
 
 This makes Linty synthesize your project.
 
